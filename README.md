@@ -11,9 +11,9 @@ markets, financial risk, data analysis and economic research.
 
 ## Background
 
-- **MSc in Economics**, El Colegio de México
+- **MSc in Economics**, El Colegio de México (2023–2025)
 - **BA in Economics**, El Colegio de México
-- **Monex**: credit risk portfolio coordinator
+- **Monex**: credit risk portfolio coordinator (June–December 2026)
 - **BBVA**: private banking
 - **Kearney**: intern
 
